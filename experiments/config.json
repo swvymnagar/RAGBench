@@ -1,0 +1,12 @@
+{
+    "run_name": "run_001_hybrid_reranker",
+    "dataset": "scifact",
+    "subset_size": 1000,
+    "num_queries": 10,
+    "chunk_size": 256,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "retriever": "hybrid",
+    "top_k": 5,
+    "rerank": true,
+    "rerank_candidates": 20
+}
